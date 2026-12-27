@@ -1,4 +1,4 @@
-<img align="right" alt="DevOps Coding" width="380" src="image.png" />
+<img align="right" alt="DevOps Coding" width="380" src="Image.jpg" />
 
 # Hi 👋, I'm Siva Kona
 
