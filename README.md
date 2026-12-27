@@ -1,4 +1,4 @@
-<img align="right" alt="DevOps Coding" width="380" src="MEE_UPLOAD_CHESINA_IMAGE_URL_IKKADA_PETTANDI" />
+<img align="right" alt="DevOps Coding" width="380" src="image.png" />
 
 # Hi 👋, I'm Siva Kona
 
