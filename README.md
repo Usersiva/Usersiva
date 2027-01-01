@@ -27,6 +27,7 @@
 
 <br clear="both"/>
 
+### GitHub Statistics
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=Usersiva&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&cache_seconds=21600" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Usersiva&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true" />
 </p>
